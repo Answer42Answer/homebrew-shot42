@@ -5,24 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.5</title>
-            <pubDate>Sat, 19 Dec 2026 18:44:17 +0800</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+            <title>0.4.6</title>
+            <pubDate>Sun, 20 Dec 2026 01:58:08 +0800</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.5 · macOS 14+ · Apple silicon
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.6 (36) · macOS 14+ · Apple silicon (arm64)
 
-修复多屏选区问题。截图和录屏时，光标所在的屏幕优先获得焦点。误点或拖出过小的选区后，仍可到另一块屏幕重新框选。尚未框选时，再按同一快捷键可重新显示遮罩。
+聚光高亮（Mac 与 iPhone）
+- 高亮工具改为聚光模式：圈选区域保持明亮，其余部分柔和压暗 55%。
+- 支持多个高亮框叠加且交叠区域保持明亮，外部仅压暗一次；前景标注和打码保持清晰置顶。
+- 简化高亮工具栏，仅在选中已有高亮时显示删除按钮。
 
-On multiple displays, the screen under the pointer gets focus during screenshot and recording selection. A stray click or undersized drag leaves the other displays available. Press the same shortcut again before selecting a region to restore the overlays.
-
-本预览版使用临时签名，未经 Apple 公证。This preview is ad hoc signed and has not been notarized by Apple.
+Spotlight highlight (Mac & iPhone)
+- Highlight now uses focus mode: selected regions stay bright while the rest of the image is dimmed by 55%.
+- Multiple overlapping highlight boxes remain bright without double-dimming the exterior, keeping foreground annotations and redactions crisp on top.
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.5/Shot42-0.4.5-macOS-arm64.dmg" length="3559739" type="application/octet-stream" sparkle:edSignature="S8QWBnm0SDC3GGYyaCHVmI2kjDanUHceFdfRJONupGgfwoHsUm83QeSgNus86se6VEJOdJIJoKb6QXvuVSi5BQ=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.6/Shot42-0.4.6-macOS-arm64.dmg" length="3556525" type="application/octet-stream" sparkle:edSignature="rYscRCzV4iEPxFAxjpO4z5Y/NlwcEN2oZtoUM5h1oOiE4oGyu7VBtksal3xhASsmUYQNgtzdVkZVqDHfJK5oBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cqxmcFB9Q31252okvouksp9NU9ioDlt7CyjUIpAushd8xzYKBevUFOEz917UgqrFD5Vn+wpbEMY4miMVhmJ6Cg==
-length: 1956
+edSignature: 4SXmx7L95opD6855eeBKo1MiumLyLE4cuVTgMNMUd/bnOXnJBLoe67XPgo8w2uWeCKRFwuPt7oAG5Jj//eaCDQ==
+length: 1982
 -->
