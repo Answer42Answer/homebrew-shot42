@@ -5,27 +5,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.6</title>
-            <pubDate>Sun, 20 Dec 2026 01:58:08 +0800</pubDate>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+            <title>0.4.7</title>
+            <pubDate>Sun, 20 Dec 2026 18:14:51 +0800</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.4.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.6 (36) · macOS 14+ · Apple silicon (arm64)
+            <description sparkle:format="plain-text"><![CDATA[macOS 14+ · Apple silicon (arm64) · 0.4.7 (37)
 
-聚光高亮（Mac 与 iPhone）
-- 高亮工具改为聚光模式：圈选区域保持明亮，其余部分柔和压暗 55%。
-- 支持多个高亮框叠加且交叠区域保持明亮，外部仅压暗一次；前景标注和打码保持清晰置顶。
-- 简化高亮工具栏，仅在选中已有高亮时显示删除按钮。
+悬浮拖拽授权引导（macOS）
+- 新增 ChatGPT 式悬浮授权卡片：将卡片中的 Shot42.app 图标直接拖入「系统设置 → 隐私与安全性 → 录屏与系统录音」列表即可完成授权，无需再点「+」浏览查找应用。
+- 内置动态指针拖拽引导动画（支持系统「减弱动态效果」），自动停靠在系统设置窗口下方，并实时检测授权状态与一键「重启生效」。
+- 设置 → 通用中的入口更新为「拖拽授权引导」，截图/录屏触发权限缺失时直接弹出引导卡片。
 
-Spotlight highlight (Mac & iPhone)
-- Highlight now uses focus mode: selected regions stay bright while the rest of the image is dimmed by 55%.
-- Multiple overlapping highlight boxes remain bright without double-dimming the exterior, keeping foreground annotations and redactions crisp on top.
+本地构建权限继承优化
+- 升级本机开发构建脚本（build_and_run.sh）：当本地签名证书轮换时，自动匹配同名有效证书并校验 designated requirement，避免静默降级为临时签名导致丢失录屏、录音和麦克风权限。
+
+Floating drag-to-settings permission guide (macOS)
+- Added a floating onboarding panel that lets you drag Shot42.app directly into System Settings → Privacy & Security → Screen & System Audio Recording without browsing via +.
+- Includes an animated pointer guide (with Reduce Motion fallback), smart placement beneath System Settings, live permission polling, and one-click Reopen.
+- Updated Settings → General to open Guided Setup and replaced blocking permission alerts with the floating guide.
+
+Stable local signing across updates
+- Improved build_and_run.sh to follow rotated same-CN local certificates and refuse silent ad-hoc downgrade so local updates preserve existing macOS permissions.
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.6/Shot42-0.4.6-macOS-arm64.dmg" length="3556525" type="application/octet-stream" sparkle:edSignature="rYscRCzV4iEPxFAxjpO4z5Y/NlwcEN2oZtoUM5h1oOiE4oGyu7VBtksal3xhASsmUYQNgtzdVkZVqDHfJK5oBg=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.7/Shot42-0.4.7-macOS-arm64.dmg" length="3661564" type="application/octet-stream" sparkle:edSignature="bBfSHwyTElShKnrpXVQvwtCjzWug9lCryaB+tzpD9xxQicQaUXMfqG6INJFThwi7CS9rTdsyJDnPKV3q4BDVBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4SXmx7L95opD6855eeBKo1MiumLyLE4cuVTgMNMUd/bnOXnJBLoe67XPgo8w2uWeCKRFwuPt7oAG5Jj//eaCDQ==
-length: 1982
+edSignature: fkX5h40HWHdZPsmKTGyvLQBfven8SmIeSc3+6As4mtMTcxiUoJfawD3xIww8MGFw1CGRS1mVurKrZYJq+UP4BQ==
+length: 2894
 -->
