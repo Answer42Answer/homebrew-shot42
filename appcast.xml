@@ -5,21 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.16</title>
-            <pubDate>Mon, 21 Dec 2026 14:48:16 +0800</pubDate>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>0.4.16</sparkle:shortVersionString>
+            <title>0.4.17</title>
+            <pubDate>Mon, 21 Dec 2026 17:11:16 +0800</pubDate>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>0.4.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[- 全新截长屏识别引擎：支持 Retina 屏大标题/卡片/渐变防误判、智能忽略大面积固定顶栏/底栏与悬浮按钮，支持更大单帧跨度、连续接缝与底部回弹上滚容错。
-- 升级为 60fps SCStream 实时帧流采集，高速甩屏时自动通过中间缓冲帧桥接，不易跟丢。
-- ⌃⇧5 滚动长截图支持窗口吸附单击直达并立即注入首帧，开始后焦点平滑交还浏览器，在网页上随手滑动即可拼接。
-- 精简截长屏悬浮控制条与侧边预览 UI，去掉冗余段数/像素数字。
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.17（构建 47）— 录屏与视频剪辑全面升级
+
+- 录屏体验升级：新增 16:9 / 9:16 / 4:3 / 1:1 / 1080p / 720p 画幅预设与自定义像素尺寸；麦克风设备选择 + 实时电平条与静音预警；原生 MP4 / GIF 双格式录制与画质预设；菜单栏实时计时与一键重录；录后直达 Quick Access 视频/GIF 悬浮卡片。
+- Studio 视频剪辑器重构：新增 12 套精选渐变 / 12 纯色与自定义取色器 / 自定义图片背景画布，支持 6 种输出画幅与边距/圆角/阴影调节；升级时间轴标尺、1x–6x 缩放、音频波形、⌘B 分割、0.5x–4x 片段变速、单声道混音；支持 1080p/720p/GIF 导出、一键复制 MP4/GIF 到剪贴板，以及拖入/打开外部 MP4/MOV 视频直接剪辑。
+- 矢量光标与智能特写（Smart Zoom）：零辅助功能权限记录 60Hz 光标与点击轨迹，支持点击锚定平滑、静止自动隐藏、3 套高清矢量光标、点击按压回弹与扩散波纹；独立特写轨道支持一键按点击聚类生成、跟随光标防抖死区与定点特写。
+- 摄像头出镜、按键提示与动态模糊：支持摄像头悬浮预览气泡与同步侧车录制，成片可自由调节画中画四角位置、圆形/圆角/矩形、镜像及特写时自动缩小；新增隐私优先快捷键 HUD 提示与镜头平移方向性动态模糊。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.16/Shot42-0.4.16-macOS-arm64.dmg" length="3939966" type="application/octet-stream" sparkle:edSignature="WN+qAr/dXQvM6onDFClEt60wFQezSqTBd5feG8/7qa9cmKz4D1KnpEbVHAdt260lpOhVsVQaceuI6PDNsNKeDQ=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.17/Shot42-0.4.17-macOS-arm64.dmg" length="4627675" type="application/octet-stream" sparkle:edSignature="3Eql60hfVtN3vtg4+rQfpSOIYHfD2xbhVOP3jC2cD/8qGxDn3SqfNXgBGpaY1q9Hd+ZWYN0lwhVZL6dIWONZDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8lzRhxzgFk3f/p6Ed1GINhb8kfxmEqmBSFCQP+Ipa1BY9r7Hbkd4PPUQvNWjGIOsBhSxu+eHz+eukEptsjR6Aw==
-length: 1880
+edSignature: VQreroq/2TD58oD1UdF3sdvkzK+vZawNb0XmExpCX9t9IkCibKmhdqXghy2f5/tR/GOy6/mjOyYkY0JTo/GVBQ==
+length: 2695
 -->
