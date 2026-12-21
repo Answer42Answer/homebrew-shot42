@@ -5,22 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.10</title>
-            <pubDate>Mon, 21 Dec 2026 11:13:15 +0800</pubDate>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>0.4.10</sparkle:shortVersionString>
+            <title>0.4.11</title>
+            <pubDate>Mon, 21 Dec 2026 12:00:38 +0800</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>0.4.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.10（构建 40）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.11（构建 41）
 
-- 截图瞄准与调整选区时新增全屏水平/垂直坐标十字参考线，并带中心避让与坐标刻度，定位更清晰。
-- 恢复区域截图（含窗口吸附高亮时）的跟随像素放大镜，并实时显示中心像素颜色名称、HEX 色号、RGB 色号与像素坐标。
-- 框选前按 H 一键复制 HEX 色号（如 #3B82F6），按 R 一键复制 RGB 色号（如 rgb(59, 130, 246)），并在放大镜内即时显示绿色「✓ 已复制」反馈；完成框选后 R/H 仍用于切换矩形与高亮工具。
+- 窗口截图与全屏截图恢复原地锁定交互（不再另弹居中独立浮窗）：全屏时工具栏居中显示在屏幕底部，窗口时工具栏居中显示在窗口下方；白边框仅保留在截完图后的独立查看/二次编辑窗口。
+- 录屏支持与截图一致的自动吸附手感：进入录屏后自动吸附悬停窗口或全屏（支持 Tab 切换），单击锁定窗口/全屏录屏，开始拖拽即切换为区域录屏。
+- 跟随放大取色镜默认位置调整至十字指针左上角，避免向右下方拖拽框选截图或录屏区域时遮挡画面内容。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.10/Shot42-0.4.10-macOS-arm64.dmg" length="3802716" type="application/octet-stream" sparkle:edSignature="UzFBQZ9ouVCgLVtBDHLnTTRmO6ubIXD+DWFYAqbsUHHNj9TOKnk9fMKYnqx3qDe8jr8yOH8PyDlX3RkvrTaeDg=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.11/Shot42-0.4.11-macOS-arm64.dmg" length="3807133" type="application/octet-stream" sparkle:edSignature="mYYTWtN8Z9DS9PfM8OZ1PMPPYPZI7wBPtZYo09lf3+i4G7W3it/OsMXP2CaJsO7jBMrJ+lmGkhyK9bIjwiphCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GmzMVmqDHdEi7KQiKPX3ERfcFpPTZDaP0udA50xxtSxtHpVGB/xFb0KMcnqZmq7pmTAaxN5XG4BLa3EeIY5IDQ==
-length: 1877
+edSignature: TijqMQRJNvl1qa7szC3P+lO3qShjnS0yZMqb87+chP74OID9LjGRXLQmeuXcYK9/WV4TMxjdYqvbsgM66J7PDQ==
+length: 1941
 -->
