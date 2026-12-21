@@ -5,21 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.15</title>
-            <pubDate>Mon, 21 Dec 2026 14:07:38 +0800</pubDate>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>0.4.15</sparkle:shortVersionString>
+            <title>0.4.16</title>
+            <pubDate>Mon, 21 Dec 2026 14:48:16 +0800</pubDate>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>0.4.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.15（构建 45）
-
-- 下载更新包或检查更新失败时，弹窗新增「重试」与「调用浏览器下载」按钮，遇到 GitHub 资源节点断流时可一键重试或直接用浏览器下载最新 DMG。
-- 「设置 → 关于」新增 Shot42 开源 GitHub 仓库入口（github.com/Answer42Answer/Shot42）与最新版本下载快捷按钮；Shot42 源码仓库已正式公开开源。
+            <description sparkle:format="plain-text"><![CDATA[- 全新截长屏识别引擎：支持 Retina 屏大标题/卡片/渐变防误判、智能忽略大面积固定顶栏/底栏与悬浮按钮，支持更大单帧跨度、连续接缝与底部回弹上滚容错。
+- 升级为 60fps SCStream 实时帧流采集，高速甩屏时自动通过中间缓冲帧桥接，不易跟丢。
+- ⌃⇧5 滚动长截图支持窗口吸附单击直达并立即注入首帧，开始后焦点平滑交还浏览器，在网页上随手滑动即可拼接。
+- 精简截长屏悬浮控制条与侧边预览 UI，去掉冗余段数/像素数字。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.15/Shot42-0.4.15-macOS-arm64.dmg" length="3917111" type="application/octet-stream" sparkle:edSignature="9bTm7wMJfB4r02E/LdOv4m0ed2zODchTrMB7vaOwxzcr89ghCNktaH8zgb8cJvaDQMrbEzeaie0FeNSrlRlXBg=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.16/Shot42-0.4.16-macOS-arm64.dmg" length="3939966" type="application/octet-stream" sparkle:edSignature="WN+qAr/dXQvM6onDFClEt60wFQezSqTBd5feG8/7qa9cmKz4D1KnpEbVHAdt260lpOhVsVQaceuI6PDNsNKeDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RLXeEzo/X4ouXiVLrZCDq5xWXAbFAI3VDM1fEMNQS1mcjnYqycoZKVevgnHZ1tsQ1IOecxodEtlJOs7IoY56Cw==
-length: 1718
+edSignature: 8lzRhxzgFk3f/p6Ed1GINhb8kfxmEqmBSFCQP+Ipa1BY9r7Hbkd4PPUQvNWjGIOsBhSxu+eHz+eukEptsjR6Aw==
+length: 1880
 -->
