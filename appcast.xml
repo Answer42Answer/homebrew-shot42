@@ -5,22 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.11</title>
-            <pubDate>Mon, 21 Dec 2026 12:00:38 +0800</pubDate>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>0.4.11</sparkle:shortVersionString>
+            <title>0.4.12</title>
+            <pubDate>Mon, 21 Dec 2026 13:22:38 +0800</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.4.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.11（构建 41）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.12（构建 42）
 
-- 窗口截图与全屏截图恢复原地锁定交互（不再另弹居中独立浮窗）：全屏时工具栏居中显示在屏幕底部，窗口时工具栏居中显示在窗口下方；白边框仅保留在截完图后的独立查看/二次编辑窗口。
-- 录屏支持与截图一致的自动吸附手感：进入录屏后自动吸附悬停窗口或全屏（支持 Tab 切换），单击锁定窗口/全屏录屏，开始拖拽即切换为区域录屏。
-- 跟随放大取色镜默认位置调整至十字指针左上角，避免向右下方拖拽框选截图或录屏区域时遮挡画面内容。
+- 窗口截图与全屏截图在原地锁定编辑状态时，四周新增清晰的白色相框边（含柔和阴影，仅用于界面高亮区分，不会写入复制或保存的导出图片），工具栏与尺寸标签自动避让白边外侧。
+- 窗口截图与全屏截图选定后直接锁定截图范围，隐藏拖拽控制点并禁止把选区拖跑或误改大小，可直接专注标注、打码与 OCR；自定义拖框的区域截图仍可在标注前自由微调选区。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.11/Shot42-0.4.11-macOS-arm64.dmg" length="3807133" type="application/octet-stream" sparkle:edSignature="mYYTWtN8Z9DS9PfM8OZ1PMPPYPZI7wBPtZYo09lf3+i4G7W3it/OsMXP2CaJsO7jBMrJ+lmGkhyK9bIjwiphCA=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.12/Shot42-0.4.12-macOS-arm64.dmg" length="3807785" type="application/octet-stream" sparkle:edSignature="iuPujLNp1Os0Sqcl6Qur/547s/VMo13VpcGJiS51J1C0Vu85TqNXEBmK8aWCVGLDMLlMzgct6b4OLP8OGPhoBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TijqMQRJNvl1qa7szC3P+lO3qShjnS0yZMqb87+chP74OID9LjGRXLQmeuXcYK9/WV4TMxjdYqvbsgM66J7PDQ==
-length: 1941
+edSignature: OZe4yJrxgiqLxqfujSial/D7AynMyAuGaxlPQWI2F+ddP2u9DdGsmA6IKLF7q0n/9GeVSDXxNfvUu5aA0/QTDQ==
+length: 1824
 -->

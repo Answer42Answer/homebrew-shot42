@@ -5,7 +5,7 @@
 **Capture, stitch, annotate and redact.**<br>
 截图、长图拼接、标注打码与录屏
 
-[**Download 0.4.11 · 下载 DMG**](https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.11/Shot42-0.4.11-macOS-arm64.dmg)  ·  [Release notes · 版本说明](https://github.com/Answer42Answer/homebrew-shot42/releases/tag/v0.4.11)
+[**Download 0.4.12 · 下载 DMG**](https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.12/Shot42-0.4.12-macOS-arm64.dmg)  ·  [Release notes · 版本说明](https://github.com/Answer42Answer/homebrew-shot42/releases/tag/v0.4.12)
 
 Apple silicon　·　macOS 14+　·　简体中文 / English
 
@@ -23,7 +23,7 @@ brew install --cask answer42answer/shot42/shot42
 
 **更新**　选择菜单栏的 Shot42 图标 →「检查更新」，按提示下载并重启。也可在「设置 → 关于」开启每日自动检查。0.4.2 和更早版本需要先手动安装一次新版。
 
-**0.4.11 OCR 提速、二级栏快捷键徽标与编辑器白边框**　快捷键徽标移至二级属性栏保持主图标清爽；本机 OCR 支持启动预热与后台预识别大幅提速；窗口/全屏截图在查看编辑态自带柔和白边相框居中呈现。
+**0.4.12 OCR 提速、二级栏快捷键徽标与编辑器白边框**　快捷键徽标移至二级属性栏保持主图标清爽；本机 OCR 支持启动预热与后台预识别大幅提速；窗口/全屏截图在查看编辑态自带柔和白边相框居中呈现。
 
 **检查超时**　如果 0.4.3 一直无法检查，请先手动安装上方 DMG。从 0.4.4 起，手动检查时若主地址 5 秒未响应，会自动尝试备用地址。失败后可重试，或将域名和错误码交给网络管理员。
 
@@ -35,7 +35,7 @@ brew install --cask answer42answer/shot42/shot42
 
 **Update** from the Shot42 menu with **Check for Updates**. Download and restart when ready. Enable optional daily checks in **Settings → About**. Versions through 0.4.2 need a one-time manual upgrade.
 
-**Faster OCR, cleaner shortcut badges & white editor frame in 0.4.11**　Moved shortcut badges to the secondary bar, accelerated on-device OCR with launch warmup and background pre-recognition, and framed window/full-screen captures with a crisp white matte in the editor.
+**Faster OCR, cleaner shortcut badges & white editor frame in 0.4.12**　Moved shortcut badges to the secondary bar, accelerated on-device OCR with launch warmup and background pre-recognition, and framed window/full-screen captures with a crisp white matte in the editor.
 
 **If 0.4.3 times out**, install the DMG above once. From 0.4.4, manual checks try a second address after five seconds without a response. You can retry or share the host and error code with your network administrator.
 
@@ -44,7 +44,7 @@ brew install --cask answer42answer/shot42/shot42
 ### Verify the DMG · 校验下载
 
 ```sh
-shasum -a 256 ~/Downloads/Shot42-0.4.11-macOS-arm64.dmg
+shasum -a 256 ~/Downloads/Shot42-0.4.12-macOS-arm64.dmg
 ```
 
 ```text

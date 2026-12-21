@@ -1,6 +1,6 @@
 cask "shot42" do
-  version "0.4.11"
-  sha256 "e731dd3fc4d5a12fed208a87790ce5cb2d56312e311ba8625e61d4f23e9230e7"
+  version "0.4.12"
+  sha256 "12b4bb3826ad00c019a7f38162a9d53f77d83af50250559ab0e3271d7fb3cb7f"
 
   url "https://github.com/Answer42Answer/homebrew-shot42/releases/download/v#{version}/Shot42-#{version}-macOS-arm64.dmg"
   name "Shot42"
