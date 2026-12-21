@@ -5,22 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.18</title>
-            <pubDate>Mon, 21 Dec 2026 19:32:15 +0800</pubDate>
-            <sparkle:version>48</sparkle:version>
-            <sparkle:shortVersionString>0.4.18</sparkle:shortVersionString>
+            <title>0.4.19</title>
+            <pubDate>Mon, 21 Dec 2026 19:58:59 +0800</pubDate>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>0.4.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.18（构建 48）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.19（构建 49 · 正式签名公证版）
 
-- 感知级精细取色词库：升级为 CIELAB + CIEDE2000 感知色差匹配，扩充至约 185 种中英双语色彩描述（如鼠尾草绿、雾霾蓝、克莱因蓝、樱花粉等）。
-- 截图背景美化（Background Tool）：支持当前 macOS 桌面壁纸与系统壁纸自动识别、8 套内置 Apple 丝绸流光壁纸、自定义图片、网格渐变、磨砂虚化与纯色背景，支持外边距、内衬、边缘自动均衡、圆角、悬浮阴影与多种画幅比例，并在选区工具栏支持快捷键 B 一键进入。
-- 窗口化图片编辑器（Windowed Image Studio）：从侧边悬浮卡片（Quick Access）、打开图片或背景美化进入编辑时，升级为分区清晰的可缩放独立窗口（顶部标注与导出栏 + 左侧可折叠背景面板 + 中央实时预览舞台 + 底部缩放与 Drag Me 快捷拖拽栏）。
+- 正式 Developer ID 签名 + Apple 官方公证：应用与 DMG 安装包均已通过 Apple 公证并装订公证票据，首次下载打开不再触发 Gatekeeper 安全拦截。
+- 系统权限自动继承：绑定稳定 Apple Team ID（4QA9VPBNC5），从旧临时签名版本升级至 0.4.19 授权一次后，后续所有更新将自动继承屏幕录制、麦克风与摄像头权限，不再需要删除重拖。
+- Hardened Runtime 摄像头权限补齐：确保正式公证环境下的录屏摄像头出镜（画中画）与麦克风采集均正常工作。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.18/Shot42-0.4.18-macOS-arm64.dmg" length="4882374" type="application/octet-stream" sparkle:edSignature="PevMltcAzVFPlLGU7nMSTjaRRY/fCHd6KG81ClIysVTinl4w9vg62uX0b0GUezhbVqm9bzxEVaisIAqHfx1VCA=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.19/Shot42-0.4.19-macOS-arm64.dmg" length="4942573" type="application/octet-stream" sparkle:edSignature="zZilfDhFEp/3Sziy4orQJjpoai1rPrr8MkBn50BGpLN9akLVO9Cg4PbpeusuLBUOz/d0hey/5I+9YUkr3CnEDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AtwK24XgAlbTCMFQo8ya1dM9OwsFh09h52jdWlyktrofVajjm5pdas9XSbOOluD7KhTaSfc1uqQp+Gkg3O5cAg==
-length: 2206
+edSignature: QDq6KZmqWm+AXntUhIMF7BVC2WwlSqI0d1ZrUHY/ZcvWUbI2ml0VYaaSD2i9ZuTYgMJggnzj2YDhUZjcFyc8CQ==
+length: 1929
 -->
