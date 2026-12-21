@@ -5,21 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.14</title>
-            <pubDate>Mon, 21 Dec 2026 13:48:00 +0800</pubDate>
-            <sparkle:version>44</sparkle:version>
-            <sparkle:shortVersionString>0.4.14</sparkle:shortVersionString>
+            <title>0.4.15</title>
+            <pubDate>Mon, 21 Dec 2026 14:07:38 +0800</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>0.4.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.14（构建 44）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.15（构建 45）
 
-- 修复多屏/外接显示器截图与录屏时，非鼠标所在屏幕残留或同步出现十字坐标线、跟随放大取色镜与顶部提示条的问题：现在仅鼠标当前所在的屏幕显示十字参考线、放大镜、窗口高亮与提示条，其余显示器一律保持干净压暗。
-- 包含 0.4.13 的全部升级：CleanShot 风格堆叠快捷悬浮预览、边缘临时隐藏与滚动长截图实时侧边预览。
+- 下载更新包或检查更新失败时，弹窗新增「重试」与「调用浏览器下载」按钮，遇到 GitHub 资源节点断流时可一键重试或直接用浏览器下载最新 DMG。
+- 「设置 → 关于」新增 Shot42 开源 GitHub 仓库入口（github.com/Answer42Answer/Shot42）与最新版本下载快捷按钮；Shot42 源码仓库已正式公开开源。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.14/Shot42-0.4.14-macOS-arm64.dmg" length="3900664" type="application/octet-stream" sparkle:edSignature="13E4ZG+UvWlZ5EtHgi6NFTDazT6bSCJFk/AtSBsYhPUIuYFSOS14xpoF04mnh0miXs05vcwyWPHfVzjORUwaCA=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.15/Shot42-0.4.15-macOS-arm64.dmg" length="3917111" type="application/octet-stream" sparkle:edSignature="9bTm7wMJfB4r02E/LdOv4m0ed2zODchTrMB7vaOwxzcr89ghCNktaH8zgb8cJvaDQMrbEzeaie0FeNSrlRlXBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /MMjHZ76oj2UXB15ODc3t7vZzhxAcNadE+Z/3tCrX9sBmdxJ1IN2VkQskuiZwJ0vfFtpFI6kBb10oIeczij+DQ==
-length: 1776
+edSignature: RLXeEzo/X4ouXiVLrZCDq5xWXAbFAI3VDM1fEMNQS1mcjnYqycoZKVevgnHZ1tsQ1IOecxodEtlJOs7IoY56Cw==
+length: 1718
 -->
