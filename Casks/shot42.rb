@@ -1,6 +1,6 @@
 cask "shot42" do
-  version "0.4.17"
-  sha256 "edbcb93d4a4658e98e377381a1f44f4f743b238b1dcf55287ba89dd6e02b2f33"
+  version "0.4.18"
+  sha256 "70cc1f2088f53bddc76efceb18ed9727afb740c99c4030e88527d6cc4942c159"
 
   if ENV["HOMEBREW_SHOT42_MIRROR"] == "oss"
     url "https://answer42.oss-cn-shanghai.aliyuncs.com/shot42/Shot42-#{version}-macOS-arm64.dmg",
