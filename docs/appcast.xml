@@ -5,22 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.19</title>
-            <pubDate>Mon, 21 Dec 2026 19:58:59 +0800</pubDate>
-            <sparkle:version>49</sparkle:version>
-            <sparkle:shortVersionString>0.4.19</sparkle:shortVersionString>
+            <title>0.4.20</title>
+            <pubDate>Mon, 21 Dec 2026 20:21:18 +0800</pubDate>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>0.4.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.19（构建 49 · 正式签名公证版）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.20（构建 50 · 正式签名公证版）
 
-- 正式 Developer ID 签名 + Apple 官方公证：应用与 DMG 安装包均已通过 Apple 公证并装订公证票据，首次下载打开不再触发 Gatekeeper 安全拦截。
-- 系统权限自动继承：绑定稳定 Apple Team ID（4QA9VPBNC5），从旧临时签名版本升级至 0.4.19 授权一次后，后续所有更新将自动继承屏幕录制、麦克风与摄像头权限，不再需要删除重拖。
-- Hardened Runtime 摄像头权限补齐：确保正式公证环境下的录屏摄像头出镜（画中画）与麦克风采集均正常工作。
+- 截长图侧边预览高亮升级：修复侧边滚动长图预览被压暗蒙层遮挡的问题，将预览窗口提升至与控制栏同级，滚动时实时呈现明亮清晰的长图卡片。
+- Retina 清晰度与尺寸优化：升级为 2×2 区域均值采样的高清缩略图，预览最大宽度增至 212pt 且可随滚动顺滑生长至全屏可用高度，小字与界面边界清晰易读。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.19/Shot42-0.4.19-macOS-arm64.dmg" length="4942573" type="application/octet-stream" sparkle:edSignature="zZilfDhFEp/3Sziy4orQJjpoai1rPrr8MkBn50BGpLN9akLVO9Cg4PbpeusuLBUOz/d0hey/5I+9YUkr3CnEDQ=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.20/Shot42-0.4.20-macOS-arm64.dmg" length="4945034" type="application/octet-stream" sparkle:edSignature="wPdgJfLTa2/Q7VBtFWICTEEdNZBs3JnD8I62eAkxR7hgwJf4ibiLeF1pYU9u0ZkHTwqEvQEvEZqOR1J4e8OSCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QDq6KZmqWm+AXntUhIMF7BVC2WwlSqI0d1ZrUHY/ZcvWUbI2ml0VYaaSD2i9ZuTYgMJggnzj2YDhUZjcFyc8CQ==
-length: 1929
+edSignature: uhALOKzgYdaf6L90A88o982f0/tJdi5yMbYnbrGtF/WmU2qIRIoRucu2816Djgqp2uHZXvoQ0hFfaUgIFYkhBA==
+length: 1769
 -->
