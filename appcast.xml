@@ -5,28 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.9</title>
-            <pubDate>Mon, 21 Dec 2026 11:01:24 +0800</pubDate>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
+            <title>0.4.10</title>
+            <pubDate>Mon, 21 Dec 2026 11:13:15 +0800</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.4.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[macOS 14+ · Apple silicon (arm64) · 0.4.9 (39)
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.10（构建 40）
 
-交互与性能打磨
-- 快捷键徽标移至二级工具栏：主工具栏图标恢复纯粹无遮挡，选中工具后在二级属性栏左侧显示清晰的快捷键数字徽标与工具名（窄屏自动精简为单数字徽标）。
-- 本机 OCR 大幅提速：应用启动时后台静默预热 Vision 模型，截图进入编辑后 150ms 自动后台预识别；无打码时零拷贝直接裁剪并将超大图像在后台缩放至 2200px 上限，关闭冗余多语种二次检测，点开 OCR 时通常可秒出结果。
-- 窗口与全屏截图独立白边相框：窗口截图与全屏截图现在直接以居中悬浮编辑器呈现，并在查看编辑状态为截图外围加上 8.5pt 柔和白边相框与外阴影（不影响导出/复制原图像素），彻底告别贴在原窗口上的粘连感。
-
-Refinements & OCR acceleration
-- Moved tool number shortcut badges off primary toolbar icons into the leading edge of the secondary attribute bar.
-- Dramatically accelerated on-device OCR with launch warmup, speculative background pre-recognition after capture, zero-copy unmasked cropping, and streamlined Vision recognition.
-- Window and full-screen captures now open centered in the floating editor framed by a crisp white matte border (excluded from exported pixels) for clear visual separation from underlying windows.
+- 截图瞄准与调整选区时新增全屏水平/垂直坐标十字参考线，并带中心避让与坐标刻度，定位更清晰。
+- 恢复区域截图（含窗口吸附高亮时）的跟随像素放大镜，并实时显示中心像素颜色名称、HEX 色号、RGB 色号与像素坐标。
+- 框选前按 H 一键复制 HEX 色号（如 #3B82F6），按 R 一键复制 RGB 色号（如 rgb(59, 130, 246)），并在放大镜内即时显示绿色「✓ 已复制」反馈；完成框选后 R/H 仍用于切换矩形与高亮工具。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.9/Shot42-0.4.9-macOS-arm64.dmg" length="3792562" type="application/octet-stream" sparkle:edSignature="END17iCKzT4pm7aKx19PpM6FbJb5PVoZ+Qni3cwPaPHydSL8EJytX9gKI6ZwYStEa6+gulHJR3V0C7G0n3JeAw=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.10/Shot42-0.4.10-macOS-arm64.dmg" length="3802716" type="application/octet-stream" sparkle:edSignature="UzFBQZ9ouVCgLVtBDHLnTTRmO6ubIXD+DWFYAqbsUHHNj9TOKnk9fMKYnqx3qDe8jr8yOH8PyDlX3RkvrTaeDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OAkvwJIpNZ1g27ORn55/VbNQrlp5/P0rOts6Uxh33dAb1wc1/scPuwvlPf+uSVEM9RBnsjqWvO/xkY5B1T2KDg==
-length: 2694
+edSignature: GmzMVmqDHdEi7KQiKPX3ERfcFpPTZDaP0udA50xxtSxtHpVGB/xFb0KMcnqZmq7pmTAaxN5XG4BLa3EeIY5IDQ==
+length: 1877
 -->
