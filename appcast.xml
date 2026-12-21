@@ -5,32 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.8</title>
-            <pubDate>Mon, 21 Dec 2026 10:38:03 +0800</pubDate>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>0.4.8</sparkle:shortVersionString>
+            <title>0.4.9</title>
+            <pubDate>Mon, 21 Dec 2026 11:01:24 +0800</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[macOS 14+ · Apple silicon (arm64) · 0.4.8 (38)
+            <description sparkle:format="plain-text"><![CDATA[macOS 14+ · Apple silicon (arm64) · 0.4.9 (39)
 
-桌面端体验升级
-- 桌面贴图外圈光晕：悬浮贴图周围新增多层柔和光晕与细描边，深色与浅色背景下均可清晰区分，外圈透明区域自动穿透点击。
-- 编辑工具与操作快捷键：1–9、0 直接切换 10 个编辑工具（同时保留字母快捷键），支持主回车/小键盘 Enter 确认复制、⌘P 贴图、⌘S 保存、E/⌘E 开关文字识别。
-- 箭头与直线支持曲线模式：在二级属性栏切换曲线模式后，拉完即显示可拖拽控制点，拖中点拉出平滑 C 型弧线，拖四分位点升阶为 4 点 S 型曲线。
-- 高亮增强：支持矩形/椭圆聚光切换，以及 15%–85% 背景压暗不透明度实时调节。
-- 工具栏本机隐私安全 OCR：点击「识别文字（E）」离线识别截图内容（已跳过安全打码区），支持图中直接点击/多选复制、弹窗「点选/编辑」双视图与一键「合并换行」。
+交互与性能打磨
+- 快捷键徽标移至二级工具栏：主工具栏图标恢复纯粹无遮挡，选中工具后在二级属性栏左侧显示清晰的快捷键数字徽标与工具名（窄屏自动精简为单数字徽标）。
+- 本机 OCR 大幅提速：应用启动时后台静默预热 Vision 模型，截图进入编辑后 150ms 自动后台预识别；无打码时零拷贝直接裁剪并将超大图像在后台缩放至 2200px 上限，关闭冗余多语种二次检测，点开 OCR 时通常可秒出结果。
+- 窗口与全屏截图独立白边相框：窗口截图与全屏截图现在直接以居中悬浮编辑器呈现，并在查看编辑状态为截图外围加上 8.5pt 柔和白边相框与外阴影（不影响导出/复制原图像素），彻底告别贴在原窗口上的粘连感。
 
-Desktop enhancements
-- Luminous halo around pinned desktop images for crisp separation on both light and dark backgrounds, with click-through outer glow.
-- Number shortcuts (1–9, 0) for all 10 editing tools alongside letter keys, plus Return/Numpad Enter to confirm & copy, ⌘P to pin, ⌘S to save, and E/⌘E for OCR.
-- Curved mode for arrows and lines with draggable on-curve control points (smooth C-curves and 4-point S-curves).
-- Spotlight highlight now supports rectangle & ellipse shapes plus an adjustable 15%–85% dimming opacity slider.
-- On-device privacy-safe OCR in the toolbar (excluding redacted masks), with interactive Live-Text canvas blocks, Blocks/Edit popover modes, and one-click Join Lines.
+Refinements & OCR acceleration
+- Moved tool number shortcut badges off primary toolbar icons into the leading edge of the secondary attribute bar.
+- Dramatically accelerated on-device OCR with launch warmup, speculative background pre-recognition after capture, zero-copy unmasked cropping, and streamlined Vision recognition.
+- Window and full-screen captures now open centered in the floating editor framed by a crisp white matte border (excluded from exported pixels) for clear visual separation from underlying windows.
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.8/Shot42-0.4.8-macOS-arm64.dmg" length="3779924" type="application/octet-stream" sparkle:edSignature="uxiucaB5OBdl086NvK52S0IfX2h0SATAIOr6BI8KrFdgsPyGYISua9EagnKOwCy1rNcH5QoFnLpMTBQR1BrOBw=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.9/Shot42-0.4.9-macOS-arm64.dmg" length="3792562" type="application/octet-stream" sparkle:edSignature="END17iCKzT4pm7aKx19PpM6FbJb5PVoZ+Qni3cwPaPHydSL8EJytX9gKI6ZwYStEa6+gulHJR3V0C7G0n3JeAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5HfntZe80ul6PpdqtvrNoY9GNbkh2mQ8irWALeksSB1XpCkwCX3Nh6Ln2ZIWAeWdDvGPLNTrQh9qEk7HYKm+DQ==
-length: 3017
+edSignature: OAkvwJIpNZ1g27ORn55/VbNQrlp5/P0rOts6Uxh33dAb1wc1/scPuwvlPf+uSVEM9RBnsjqWvO/xkY5B1T2KDg==
+length: 2694
 -->
