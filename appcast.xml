@@ -5,23 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Shot42</title>
         <sparkle:bundleIdentifier>studio.safeshot.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.13</title>
-            <pubDate>Mon, 21 Dec 2026 13:41:33 +0800</pubDate>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>0.4.13</sparkle:shortVersionString>
+            <title>0.4.14</title>
+            <pubDate>Mon, 21 Dec 2026 13:48:00 +0800</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>0.4.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.13（构建 43）
+            <description sparkle:format="plain-text"><![CDATA[Shot42 0.4.14（构建 44）
 
-- 全新快捷悬浮预览（参考 CleanShot 交互，默认左下角）：平时仅展示纯净圆角截图卡片，不外露工具栏；悬停单张卡片时才浮现「复制 / 保存 / 编辑 / 贴图 / OCR 提取文字 / 关闭」操作按钮与反馈提示。
-- 多图纵向堆叠与全场景拖拽：连续截图自动向上叠加（最多保留 5 张），不再挤掉上一张；直接拖拽卡片即可将 PNG 文件拖入微信、浏览器、访达或任意应用。
-- 临时隐藏悬浮预览：点击或向下拖拽底部小横条即可将所有悬浮卡片丝滑收起至屏幕底边小标签（上方区域完全穿透点击且暂停倒计时），点击底边小标签即可一键拉回。
-- 滚动长截图全新实时侧边预览与紧凑底栏：滚动过程中在选区左侧实时生长白边长图预览（贴边自动翻至右侧），底部控制条精简为「取消 / 实时高度 / 完成」。
+- 修复多屏/外接显示器截图与录屏时，非鼠标所在屏幕残留或同步出现十字坐标线、跟随放大取色镜与顶部提示条的问题：现在仅鼠标当前所在的屏幕显示十字参考线、放大镜、窗口高亮与提示条，其余显示器一律保持干净压暗。
+- 包含 0.4.13 的全部升级：CleanShot 风格堆叠快捷悬浮预览、边缘临时隐藏与滚动长截图实时侧边预览。
 ]]></description>
-            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.13/Shot42-0.4.13-macOS-arm64.dmg" length="3898737" type="application/octet-stream" sparkle:edSignature="fQA/3oIMEs/g/tNWnU5/LXho4ehwZbv/3Gdhyn2EUZL7kOUCtGMwOx2xv2dn36vLQQlcgQ94yhBBZUZe0A4gAg=="></enclosure>
+            <enclosure url="https://github.com/Answer42Answer/homebrew-shot42/releases/download/v0.4.14/Shot42-0.4.14-macOS-arm64.dmg" length="3900664" type="application/octet-stream" sparkle:edSignature="13E4ZG+UvWlZ5EtHgi6NFTDazT6bSCJFk/AtSBsYhPUIuYFSOS14xpoF04mnh0miXs05vcwyWPHfVzjORUwaCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q5TAB2VaAFu+OAF7zFcYl98v5bW5PA5YXSCPKHLrnEIkB1LT6v7s8emtY2iTReW1aYFBQw+Zz52ZzeMX9Q6TAA==
-length: 2260
+edSignature: /MMjHZ76oj2UXB15ODc3t7vZzhxAcNadE+Z/3tCrX9sBmdxJ1IN2VkQskuiZwJ0vfFtpFI6kBb10oIeczij+DQ==
+length: 1776
 -->
